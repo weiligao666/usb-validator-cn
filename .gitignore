@@ -1,0 +1,7 @@
+dist/
+*.exe
+*.out
+*.tmp
+*.png
+*.log
+app.ico
